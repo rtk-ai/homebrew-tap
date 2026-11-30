@@ -1,23 +1,23 @@
 class Rtk < Formula
   desc "Rust Token Killer - High-performance CLI proxy to minimize LLM token consumption"
   homepage "https://www.rtk-ai.app"
-  version "1.2.1"
+  version "1.3.0"
   license all_of: ["Apache-2.0", "BUSL-1.1"]
 
   conflicts_with "rtk-oss", because: "both install the rtk binary"
 
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/rtk-ai/rtk/releases/download/v1.2.1/rtk-aarch64-apple-darwin.tar.gz"
-    sha256 "3bc2a92f1d3e404ef99c200cddcc0f4917d6c4ed5b127a751938a96f57d4ed9a"
+    url "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-aarch64-apple-darwin.tar.gz"
+    sha256 "f815ede4d19294150fb4d5cd6be337a2007ac621b8d3f669f5c9dce7996ef134"
   elsif OS.mac? && Hardware::CPU.intel?
-    url "https://github.com/rtk-ai/rtk/releases/download/v1.2.1/rtk-x86_64-apple-darwin.tar.gz"
-    sha256 "107e272253c0aa36c9c85fbf9dd188bdb58d86c6ba9a85b49122420baf6e4c5c"
+    url "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-x86_64-apple-darwin.tar.gz"
+    sha256 "c60a043078b119053d9ddad781778007f1483e78e567900a3218dc5a48b6ee2f"
   elsif OS.linux? && Hardware::CPU.arm?
-    url "https://github.com/rtk-ai/rtk/releases/download/v1.2.1/rtk-aarch64-unknown-linux-musl.tar.gz"
-    sha256 "cae1a911eda9e898dbb90039436e9d53922b20afb1e3e4ae341f749eb62b7781"
+    url "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-aarch64-unknown-linux-musl.tar.gz"
+    sha256 "82c3f2e3e60dc11f7e2c55656ca262fd52108ebe521f5cd3cae90c6a17691dc9"
   elsif OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/rtk-ai/rtk/releases/download/v1.2.1/rtk-x86_64-unknown-linux-musl.tar.gz"
-    sha256 "75f64525711be935657a6b228d929c24bd9d1ab7d640ea374a8b913e5b5bac05"
+    url "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-x86_64-unknown-linux-musl.tar.gz"
+    sha256 "cdef84131115926a1a9c42aa4ec24cdadfac430d757f90424d3c07876aa83163"
   end
 
   def install
