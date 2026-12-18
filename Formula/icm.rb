@@ -1,28 +1,28 @@
 class Icm < Formula
   desc "Permanent memory for AI agents — MCP server with hybrid search"
   homepage "https://github.com/rtk-ai/icm"
-  version "0.11.9"
+  version "0.11.10"
   license "Apache-2.0"
 
   on_macos do
     on_intel do
-      url "https://github.com/rtk-ai/icm/releases/download/icm-v0.11.9/icm-x86_64-apple-darwin.tar.gz"
-      sha256 "e092d6efcc7ee490a3a8a150c21a590ce15a097fac9505a278deec78e4686eae"
+      url "https://github.com/rtk-ai/icm/releases/download/icm-v0.11.10/icm-x86_64-apple-darwin.tar.gz"
+      sha256 "20e61bb8a3b014446cace3c4c15f98591fc845e4cb960f4459974ae9f6532e43"
     end
     on_arm do
-      url "https://github.com/rtk-ai/icm/releases/download/icm-v0.11.9/icm-aarch64-apple-darwin.tar.gz"
-      sha256 "943a25042300ef530d11f2a8516ee776429b8cda20676351dba4099030784cf4"
+      url "https://github.com/rtk-ai/icm/releases/download/icm-v0.11.10/icm-aarch64-apple-darwin.tar.gz"
+      sha256 "08e9f6fce771ce92db00847b3f865adcdae902c56fa474eab680baee0352b4c1"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/rtk-ai/icm/releases/download/icm-v0.11.9/icm-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "ad4e25f0588d9088f46b2b30f35511eba44e7ec020c7fb9cdfd0ec5d323ae261"
+      url "https://github.com/rtk-ai/icm/releases/download/icm-v0.11.10/icm-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "566602f0957d51d78d85e5b4119fbc3bcf437287e9430c86b39dd613ebc0d170"
     end
     on_arm do
-      url "https://github.com/rtk-ai/icm/releases/download/icm-v0.11.9/icm-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "633fb771748454750edb047f2122eb93862f2685ad7afabef6a8439df9f390b3"
+      url "https://github.com/rtk-ai/icm/releases/download/icm-v0.11.10/icm-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "17a1f6f2294452a9677108fc0a032c2d2000ffe58db2a30c65b1ced4f90092dc"
     end
   end
 
